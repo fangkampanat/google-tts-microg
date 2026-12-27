@@ -1,4 +1,4 @@
-# Google TTS for MicroG-RE
+# Google TTS for MicroG
 
 Patched Google TTS for BYD DiLink 3.0. Fixes voice downloads with Morphe MicroG 8.0.0, adds a **Google TTS** launcher icon, and installs as one ARM64 APK.
 
